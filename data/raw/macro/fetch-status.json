@@ -1,7 +1,6 @@
 {
   "fetched_at": "2026-11-27T15:26:10.416665+00:00",
   "errors": [
-    "DXY: Command '['curl', '-gfsSL', '--max-time', '60', 'https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1420070400&period2=1795879575&interval=1d&events=history']' returned non-zero exit status 56.",
     "Glassnode exchange supply: GLASSNODE_API_KEY is not configured"
   ]
 }
