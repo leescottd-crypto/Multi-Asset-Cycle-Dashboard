@@ -2,7 +2,7 @@
   "series_id": "DCOILWTICO",
   "source": "Federal Reserve Bank of St. Louis (FRED)",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO",
-  "fetched_at": "2026-11-06T17:00:37.196220+00:00",
+  "fetched_at": "2026-11-27T15:26:10.416665+00:00",
   "observations": [
     {
       "date": "1986-01-02",
@@ -38151,6 +38151,66 @@
     {
       "date": "2026-11-03",
       "value": 99.64
+    },
+    {
+      "date": "2026-11-04",
+      "value": 91.73
+    },
+    {
+      "date": "2026-11-05",
+      "value": 94.05
+    },
+    {
+      "date": "2026-11-06",
+      "value": 94.37
+    },
+    {
+      "date": "2026-11-09",
+      "value": 90.4
+    },
+    {
+      "date": "2026-11-10",
+      "value": 89.62
+    },
+    {
+      "date": "2026-11-11",
+      "value": 89.62
+    },
+    {
+      "date": "2026-11-12",
+      "value": 92.3
+    },
+    {
+      "date": "2026-11-13",
+      "value": 91.96
+    },
+    {
+      "date": "2026-11-16",
+      "value": 89.24
+    },
+    {
+      "date": "2026-11-17",
+      "value": 89.53
+    },
+    {
+      "date": "2026-11-18",
+      "value": 86.81
+    },
+    {
+      "date": "2026-11-19",
+      "value": 86.78
+    },
+    {
+      "date": "2026-11-20",
+      "value": 87.59
+    },
+    {
+      "date": "2026-11-23",
+      "value": 81.42
+    },
+    {
+      "date": "2026-11-24",
+      "value": 82.24
     }
   ]
 }

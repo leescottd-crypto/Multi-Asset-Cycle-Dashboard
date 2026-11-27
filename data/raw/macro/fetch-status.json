@@ -1,19 +1,7 @@
 {
-  "fetched_at": "2026-11-10T17:00:52.115516+00:00",
+  "fetched_at": "2026-11-27T15:26:10.416665+00:00",
   "errors": [
-    "FRED WALCL: The read operation timed out",
-    "FRED WTREGEN: The read operation timed out",
-    "FRED RRPONTSYD: The read operation timed out",
-    "FRED DTWEXBGS: The read operation timed out",
-    "FRED DFII10: The read operation timed out",
-    "FRED NFCI: The read operation timed out",
-    "FRED M2SL: The read operation timed out",
-    "FRED TREAST: The read operation timed out",
-    "FRED DCOILWTICO: The read operation timed out",
-    "FRED BAA10Y: The read operation timed out",
-    "FRED VIXCLS: The read operation timed out",
-    "FRED CPIAUCSL: The read operation timed out",
-    "Treasury debt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>",
+    "DXY: Command '['curl', '-gfsSL', '--max-time', '60', 'https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1420070400&period2=1795879575&interval=1d&events=history']' returned non-zero exit status 56.",
     "Glassnode exchange supply: GLASSNODE_API_KEY is not configured"
   ]
 }

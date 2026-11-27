@@ -2,7 +2,7 @@
   "series_id": "CPIAUCSL",
   "source": "Federal Reserve Bank of St. Louis (FRED)",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-  "fetched_at": "2026-11-06T17:00:37.196220+00:00",
+  "fetched_at": "2026-11-27T15:26:10.416665+00:00",
   "observations": [
     {
       "date": "1947-01-01",
@@ -3827,6 +3827,10 @@
     {
       "date": "2026-09-01",
       "value": 336.298
+    },
+    {
+      "date": "2026-10-01",
+      "value": 337.476
     }
   ]
 }

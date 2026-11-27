@@ -3,7 +3,7 @@
   "source_url": "https://docs.coinmetrics.io/api/v4/",
   "api_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=SplyExNtv&frequency=1d&start_time=2014-01-01&page_size=10000",
   "metric": "SplyExNtv",
-  "fetched_at": "2026-11-10T17:00:52.115516+00:00",
+  "fetched_at": "2026-11-27T15:26:10.416665+00:00",
   "unit": "BTC",
   "methodology_warning": "Coin Metrics includes balances held by exchanges and addresses it has identified. Label coverage can change, and the balance is exchange custody inventory rather than BTC necessarily posted in live sell orders.",
   "observations": [
@@ -17981,7 +17981,7 @@
     },
     {
       "date": "2026-04-21",
-      "value": 2571263.2868024
+      "value": 2571263.28769133
     },
     {
       "date": "2026-04-22",
@@ -18721,7 +18721,7 @@
     },
     {
       "date": "2026-10-23",
-      "value": 2686043.41861084
+      "value": 2685905.07563828
     },
     {
       "date": "2026-10-24",
@@ -18790,6 +18790,74 @@
     {
       "date": "2026-11-09",
       "value": 2701576.81299482
+    },
+    {
+      "date": "2026-11-10",
+      "value": 2708334.44988788
+    },
+    {
+      "date": "2026-11-11",
+      "value": 2719874.21376106
+    },
+    {
+      "date": "2026-11-12",
+      "value": 2723130.5691887
+    },
+    {
+      "date": "2026-11-13",
+      "value": 2723961.85447935
+    },
+    {
+      "date": "2026-11-14",
+      "value": 2720718.54204286
+    },
+    {
+      "date": "2026-11-15",
+      "value": 2708826.18786004
+    },
+    {
+      "date": "2026-11-16",
+      "value": 2711617.39093292
+    },
+    {
+      "date": "2026-11-17",
+      "value": 2707552.10221694
+    },
+    {
+      "date": "2026-11-18",
+      "value": 2711760.24371808
+    },
+    {
+      "date": "2026-11-19",
+      "value": 2710118.4300835
+    },
+    {
+      "date": "2026-11-20",
+      "value": 2709906.0558609
+    },
+    {
+      "date": "2026-11-21",
+      "value": 2698129.34754411
+    },
+    {
+      "date": "2026-11-22",
+      "value": 2699120.72331477
+    },
+    {
+      "date": "2026-11-23",
+      "value": 2708748.5228757
+    },
+    {
+      "date": "2026-11-24",
+      "value": 2709516.49061371
+    },
+    {
+      "date": "2026-11-25",
+      "value": 2712501.73736232
+    },
+    {
+      "date": "2026-11-26",
+      "value": 2710498.19520816
     }
   ]
 }

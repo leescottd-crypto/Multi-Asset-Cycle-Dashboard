@@ -10,10 +10,10 @@
   "exchange": "Coinbase Exchange",
   "instrument_type": "CRYPTOCURRENCY",
   "category": "Decentralized exchange network",
-  "rows": 279,
+  "rows": 296,
   "first_date": "2026-02-05",
-  "last_date": "2026-11-10",
-  "fetched_at": "2026-11-10T17:00:34.567381+00:00",
+  "last_date": "2026-11-27",
+  "fetched_at": "2026-11-27T15:23:51.721544+00:00",
   "request_count": 4,
   "limitation": "History begins when the USD product became available on Coinbase. The current-day close is a provisional spot price until the daily candle finalizes; short-history assets may not yet have a 200-week moving average."
 }

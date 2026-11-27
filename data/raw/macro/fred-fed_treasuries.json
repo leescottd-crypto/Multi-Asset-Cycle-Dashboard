@@ -2,7 +2,7 @@
   "series_id": "TREAST",
   "source": "Federal Reserve Bank of St. Louis (FRED)",
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TREAST",
-  "fetched_at": "2026-11-06T17:00:37.196220+00:00",
+  "fetched_at": "2026-11-27T15:26:10.416665+00:00",
   "observations": [
     {
       "date": "2002-12-18",
@@ -4991,6 +4991,14 @@
     {
       "date": "2026-11-04",
       "value": 4578777.0
+    },
+    {
+      "date": "2026-11-11",
+      "value": 4586607.0
+    },
+    {
+      "date": "2026-11-18",
+      "value": 4587132.0
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-10T17:13:00.542593+00:00",
+  "generated_at": "2026-11-27T15:26:39.181190+00:00",
   "status": "live",
   "status_message": "Ten-year daily exchange-supply history is available.",
   "exchange_metrics": [
     {
       "key": "exchange_reserve",
       "label": "BTC on Tracked Exchanges",
-      "value": 2701576.812995,
-      "date": "2026-11-09",
+      "value": 2710498.195208,
+      "date": "2026-11-26",
       "unit": "BTC",
-      "change_3m": 33749.43,
-      "change_12m": 7442.13,
-      "change_3m_pct": 1.27,
-      "change_12m_pct": 0.28,
-      "percentile_since_2015": 45.9,
+      "change_3m": 7256.52,
+      "change_12m": 3691.02,
+      "change_3m_pct": 0.27,
+      "change_12m_pct": 0.14,
+      "percentile_since_2015": 46.9,
       "cadence": "daily",
       "source": "Coin Metrics Community API",
       "source_url": "https://docs.coinmetrics.io/api/v4/",
@@ -637,8 +637,8 @@
           "value": 2665091.86877
         },
         {
-          "date": "2026-11-09",
-          "value": 2701576.812995
+          "date": "2026-11-26",
+          "value": 2710498.195208
         }
       ],
       "metric_id": "SplyExNtv"
@@ -647,14 +647,14 @@
   "stablecoin": {
     "key": "stablecoin_supply",
     "label": "USD Stablecoin Supply",
-    "value": 292.025633,
-    "date": "2026-11-10",
+    "value": 281.918083,
+    "date": "2026-11-27",
     "unit": "USD billions",
-    "change_3m": -7.22,
-    "change_12m": -9.87,
-    "change_3m_pct": -2.41,
-    "change_12m_pct": -3.27,
-    "percentile_since_2015": 87.4,
+    "change_3m": -17.67,
+    "change_12m": -18.26,
+    "change_3m_pct": -5.9,
+    "change_12m_pct": -6.08,
+    "percentile_since_2015": 86.5,
     "cadence": "daily",
     "source": "DefiLlama Stablecoins",
     "source_url": "https://stablecoins.llama.fi/stablecoincharts/all",
@@ -935,167 +935,167 @@
       },
       {
         "date": "2023-07-31",
-        "value": 125.252866
+        "value": 126.107361
       },
       {
         "date": "2023-08-31",
-        "value": 124.815094
+        "value": 125.272254
       },
       {
         "date": "2023-09-30",
-        "value": 123.414598
+        "value": 124.30673
       },
       {
         "date": "2023-10-31",
-        "value": 123.946615
+        "value": 124.574908
       },
       {
         "date": "2023-11-30",
-        "value": 127.773563
+        "value": 128.62177
       },
       {
         "date": "2023-12-31",
-        "value": 130.020353
+        "value": 130.420996
       },
       {
         "date": "2024-01-31",
-        "value": 134.667911
+        "value": 135.536435
       },
       {
         "date": "2024-02-29",
-        "value": 140.111109
+        "value": 140.774937
       },
       {
         "date": "2024-03-31",
-        "value": 150.055833
+        "value": 150.371504
       },
       {
         "date": "2024-04-30",
-        "value": 159.153098
+        "value": 159.417106
       },
       {
         "date": "2024-05-31",
-        "value": 159.957217
+        "value": 160.154679
       },
       {
         "date": "2024-06-30",
-        "value": 160.687418
+        "value": 160.726077
       },
       {
         "date": "2024-07-31",
-        "value": 163.621741
+        "value": 163.530551
       },
       {
         "date": "2024-08-31",
-        "value": 169.48386
+        "value": 170.087833
       },
       {
         "date": "2024-09-30",
-        "value": 172.180424
+        "value": 172.275656
       },
       {
         "date": "2024-10-31",
-        "value": 172.326005
+        "value": 172.738824
       },
       {
         "date": "2024-11-30",
-        "value": 194.180908
+        "value": 193.29255
       },
       {
         "date": "2024-12-31",
-        "value": 203.74831
+        "value": 202.900586
       },
       {
         "date": "2025-01-31",
-        "value": 216.633955
+        "value": 215.739648
       },
       {
         "date": "2025-02-28",
-        "value": 223.504147
+        "value": 222.633771
       },
       {
         "date": "2025-03-31",
-        "value": 232.848019
+        "value": 230.655031
       },
       {
         "date": "2025-04-30",
-        "value": 239.849012
+        "value": 237.058614
       },
       {
         "date": "2025-05-31",
-        "value": 244.782037
+        "value": 241.624383
       },
       {
         "date": "2025-06-30",
-        "value": 250.792566
+        "value": 247.481923
       },
       {
         "date": "2025-07-31",
-        "value": 263.486964
+        "value": 260.648953
       },
       {
         "date": "2025-08-31",
-        "value": 280.257856
+        "value": 277.901035
       },
       {
         "date": "2025-09-30",
-        "value": 294.566503
+        "value": 292.263059
       },
       {
         "date": "2025-10-31",
-        "value": 304.345657
+        "value": 301.682719
       },
       {
         "date": "2025-11-30",
-        "value": 303.33723
+        "value": 301.289816
       },
       {
         "date": "2025-12-31",
-        "value": 304.429134
+        "value": 302.959568
       },
       {
         "date": "2026-01-31",
-        "value": 301.226148
+        "value": 299.732889
       },
       {
         "date": "2026-02-28",
-        "value": 304.02028
+        "value": 302.076504
       },
       {
         "date": "2026-03-31",
-        "value": 308.543596
+        "value": 306.331718
       },
       {
         "date": "2026-04-30",
-        "value": 312.059459
+        "value": 309.792208
       },
       {
         "date": "2026-05-31",
-        "value": 312.257154
+        "value": 309.833928
       },
       {
         "date": "2026-06-30",
-        "value": 304.127033
+        "value": 301.893315
       },
       {
         "date": "2026-07-31",
-        "value": 298.540172
+        "value": 295.880514
       },
       {
         "date": "2026-08-31",
-        "value": 302.164988
+        "value": 299.386073
       },
       {
         "date": "2026-09-30",
-        "value": 306.353436
+        "value": 304.123192
       },
       {
         "date": "2026-10-31",
-        "value": 298.981769
+        "value": 296.988796
       },
       {
-        "date": "2026-11-10",
-        "value": 292.025633
+        "date": "2026-11-27",
+        "value": 281.918083
       }
     ]
   },

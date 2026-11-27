@@ -164,15 +164,15 @@
   "archive_policy": "immutable",
   "current": {
     "file": "data/fiscal-flow/current.json",
-    "fiscal_year": 2026,
+    "fiscal_year": 2027,
     "precision": "cents rounded to nearest dollar",
-    "sha256": "ba43d8f2258eb469317d5859aab645cd43f5ef46b50c40efd212a34bab67b686",
+    "sha256": "25f591e227f832cc538ae858b9926761b339f6df645d4d53b4ab6c7343c5e090",
     "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9",
     "status": "current-ytd"
   },
   "debt": {
     "file": "data/fiscal-flow/debt.json",
-    "sha256": "c691e90ecc2769b416b5d5ef99f79f106c63a3a26a3511d466184cc5e1949a28",
+    "sha256": "b741079e1bd95b1fa01cae0653fc6ea5a30e7027a4fed0a316861691f9b9400a",
     "source_url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
   },
   "schema_version": 2

@@ -82,8 +82,8 @@
     }
   },
   "current": {
-    "record_date": "2026-11-06",
-    "total_public_debt_outstanding_dollars": 40552751019093
+    "record_date": "2026-11-24",
+    "total_public_debt_outstanding_dollars": 40793305704797
   },
   "definition": "Total Public Debt Outstanding: debt held by the public plus intragovernmental holdings.",
   "source_url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
